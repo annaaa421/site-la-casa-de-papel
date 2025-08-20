@@ -4,7 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>La Casa de Papel</title>
+
   <style>
+    /* Importando a fonte local */
+    @font-face {
+      font-family: 'Black Coffee Shadow';
+      src: url('fonts/Black-Coffee-Shadow.ttf') format('truetype');
+      font-weight: normal;
+      font-style: normal;
+    }
+
     body {
       font-family: Arial, sans-serif;
       margin: 0;
@@ -12,37 +21,54 @@
       background-color: #111;
       color: #fff;
     }
+
     header {
       background-color: #b30000;
       padding: 20px;
       text-align: center;
     }
+
     header h1 {
       margin: 0;
-      font-style: italic; /* apenas o título em cursivo */
+      font-family: 'Black Coffee Shadow', sans-serif;
+      font-size: 3em;
+      font-style: normal;
+      letter-spacing: 2px;
+      color: #fff;
     }
+
+    header p {
+      margin: 5px 0 0 0;
+      font-size: 1.2em;
+    }
+
     nav {
       background-color: #222;
       padding: 10px;
       text-align: center;
     }
+
     nav a {
       color: white;
       text-decoration: none;
       margin: 0 15px;
       font-weight: bold;
     }
+
     nav a:hover {
       color: #b30000;
     }
+
     section {
       padding: 20px;
     }
+
     .personagens {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
       gap: 20px;
     }
+
     .card {
       background-color: #222;
       padding: 15px;
@@ -50,11 +76,21 @@
       text-align: center;
       box-shadow: 0 4px 8px rgba(0,0,0,0.5);
     }
+
     footer {
       text-align: center;
       padding: 15px;
       background-color: #b30000;
       margin-top: 20px;
+    }
+
+    h2 {
+      border-bottom: 2px solid #b30000;
+      padding-bottom: 5px;
+    }
+
+    ul {
+      padding-left: 20px;
     }
   </style>
 </head>
@@ -66,7 +102,9 @@
 
   <nav>
     <a href="#sobre">Sobre</a>
+    <a href="#historia">História</a>
     <a href="#personagens">Personagens</a>
+    <a href="#premios">Prêmios</a>
     <a href="#curiosidades">Curiosidades</a>
   </nav>
 
@@ -75,6 +113,18 @@
     <p>
       <strong>La Casa de Papel</strong> é uma série espanhola que conta a história de um grupo de assaltantes,
       liderados pelo "Professor", que planejam assaltos grandiosos à Casa da Moeda e ao Banco da Espanha.
+      Com seu enredo eletrizante e personagens marcantes, a produção se tornou um fenômeno mundial.
+    </p>
+  </section>
+
+  <section id="historia">
+    <h2>História</h2>
+    <p>
+      A trama começa com o Professor recrutando oito criminosos com habilidades especiais para realizar o maior
+      assalto da história: invadir a Casa da Moeda da Espanha e imprimir bilhões de euros. Durante o sequestro,
+      eles precisam lidar com a polícia, com reféns e até com conflitos entre si.  
+      Após o sucesso parcial do primeiro plano, a série continua com um segundo assalto ainda mais ousado:
+      o Banco da Espanha. A série mistura ação, emoção, drama e críticas sociais.
     </p>
   </section>
 
@@ -97,7 +147,33 @@
         <h3>Nairobi</h3>
         <p>Especialista em falsificação e coração do grupo.</p>
       </div>
+      <div class="card">
+        <h3>Rio</h3>
+        <p>Jovem hacker e namorado de Tóquio.</p>
+      </div>
+      <div class="card">
+        <h3>Denver</h3>
+        <p>Conhecido por sua risada única, filho de Moscou.</p>
+      </div>
+      <div class="card">
+        <h3>Moscou</h3>
+        <p>Pai de Denver e especialista em túneis.</p>
+      </div>
+      <div class="card">
+        <h3>Lisboa (Raquel)</h3>
+        <p>Inspetora que se apaixona pelo Professor e se junta ao grupo.</p>
+      </div>
     </div>
+  </section>
+
+  <section id="premios">
+    <h2>Prêmios</h2>
+    <ul>
+      <li><strong>Emmy Internacional (2018):</strong> Melhor Drama.</li>
+      <li><strong>Premios Fénix:</strong> Melhor Série de Drama.</li>
+      <li><strong>Premios Iris:</strong> Melhor Diretor, Melhor Ator (Álvaro Morte).</li>
+      <li>Reconhecimento mundial como uma das séries mais assistidas da Netflix.</li>
+    </ul>
   </section>
 
   <section id="curiosidades">
@@ -105,7 +181,8 @@
     <ul>
       <li>O macacão vermelho e a máscara de Dalí se tornaram ícones culturais.</li>
       <li>A música "Bella Ciao" virou um hino da série.</li>
-      <li>A produção ganhou prêmios internacionais, incluindo um Emmy.</li>
+      <li>A série foi dublada em mais de 30 idiomas.</li>
+      <li>Ela foi a série de língua não inglesa mais assistida da Netflix por um bom tempo.</li>
     </ul>
   </section>
 
@@ -114,3 +191,4 @@
   </footer>
 </body>
 </html>
+
